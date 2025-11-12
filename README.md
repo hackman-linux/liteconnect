@@ -17,4 +17,4 @@ Lightweight, ad-free platform for meaningful connections. Solves: Addiction, Pri
 - Backend: Node/Express + SQLite
 - Privacy: Helmet, Crypto libs
 
-Built with ❤️ by [Your Team] & Grok.
+Built with ❤️ by Mr_Codex & Grok.
